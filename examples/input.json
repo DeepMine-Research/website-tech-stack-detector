@@ -1,0 +1,7 @@
+{
+  "domains": [
+    "webflow.com",
+    "nextjs.org"
+  ],
+  "includeDns": true
+}
