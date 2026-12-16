@@ -1,0 +1,7 @@
+{
+  "domains": [
+    "cloudflare.com",
+    "techcrunch.com"
+  ],
+  "includeDns": true
+}
