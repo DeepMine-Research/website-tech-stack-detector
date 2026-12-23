@@ -1,10 +1,31 @@
 # Website Tech Stack Detector
 
-Identify technologies visible on public websites, such as CMSs and analytics tools. The examples call the hosted [Apify Actor](https://apify.com/deepmine/website-tech-stack-detector) and return its default dataset as JSON.
+## Switch from BuiltWith in 10 seconds
+
+**From $0.29/1K websites, all-in, $0 start, no login. 3x cheaper than the most used tech stack scraper on Apify.** Change one Actor ID, then fill in the fields below:
+
+```diff
+- run = client.actor("builtwith/builtwith-official-technology-scraper").call(run_input=run_input)
++ run = client.actor("deepmine/website-tech-stack-detector").call(run_input=run_input)
+```
 
 <!-- price-sync: actor=deepmine/website-tech-stack-detector -->
-> **All-in price, checked December 15, 2026:** [Website Tech Stack Detector](https://apify.com/deepmine/website-tech-stack-detector) costs $0.59 on Free and $0.29 on Business per 1,000 websites, technologies, CMS, e-commerce platform and DNS records included, with no start fee.
->
+| Price per 1,000 websites | This Actor | `builtwith/builtwith-official-technology-scraper` | Cheaper |
+| --- | ---: | ---: | ---: |
+| Free | **$0.59** | $2.00 | 3x |
+| Starter | **$0.49** | $2.00 | 4x |
+| Scale | **$0.39** | $2.00 | 5x |
+| Business | **$0.29** | $2.00 | 6x |
+| Start fee | **$0** | None listed | |
+
+USD per 1,000 websites, Apify Store list prices checked December 22, 2026. The headline is the smallest gap of the four plans, rounded down. Add-ons of the other Actor are left out. You need an Apify account and token to run it.
+
+**Input mapping:** put the sites in `domains`, and turn on `includeDns` for email DNS signals. You get one row per website, with the evidence for each match.
+
+**Ready to import:** the [n8n workflow](n8n/workflow.json) and [MCP config](mcp/config.json) in this repo. More n8n, Make and MCP files are in [our templates](https://github.com/Preternix/apify-n8n-templates) and on [preternix.com](https://preternix.com/templates/).
+
+Identify technologies visible on public websites, such as CMSs and analytics tools. The examples call the hosted [Apify Actor](https://apify.com/deepmine/website-tech-stack-detector) and return its default dataset as JSON.
+
 > **Running 100k+ rows a month?** Email [enterprise@preternix.com](mailto:enterprise@preternix.com) for a free 1,000-row side-by-side test and a Business plan cost projection.
 
 ## Copy-paste quickstart
@@ -109,9 +130,9 @@ Selected dataset fields. Availability varies by record and input settings.
 
 ## Pricing
 
-Pricing checked on 2026-12-15 UTC. Prices are in USD per 1,000 events. Your Apify plan determines the tier. Check [current pricing](https://apify.com/deepmine/website-tech-stack-detector/pricing) before running at scale.
+USD per 1,000 events, checked December 22, 2026. Your Apify plan sets the price. Check [current pricing](https://apify.com/deepmine/website-tech-stack-detector/pricing) before running at scale.
 
-| Event | FREE | BRONZE | SILVER | GOLD | PLATINUM | DIAMOND | When charged |
+| Event | Free | Starter | Scale | Business | Platinum | Diamond | When charged |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | Website result | $0.59 | $0.49 | $0.39 | $0.29 | $0.29 | $0.29 | One unique website saved to your results. |
 
